@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-001315-C4C4-EventualGeneralizedFourCycleExtremalUpperBound",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "dcec0023661c3170b7ae6847d7c10ad600f4e587df52f3836bf6819550b987ae",
+      "source": {
+        "revision": "38eecbd5e1c82a2cd208c8ff5e99d92fda6ebad5",
+        "path": "README.md",
+        "sha256": "f8ca6beb202df9db7abe6c7d1ed3d952073a52309028d0491de6f30966edad9a",
+        "authors": [
+          "Zoltán Füredi"
+        ],
+        "locator": "Füredi (1984), Section 1, Conjecture 1.4, printed p. 162, first sentence, for every uniformity at least three.",
+        "prior_credit": "Zoltán Füredi states this upper bound in the first sentence of Conjecture 1.4. At uniformity three, Liu’s Theorem 1 and Zhang’s Theorem 1.4 establish the bound for all positive orders. For higher uniformity Huang, Ma, and Yang’s Theorem 1.2 gives it via the exact formula. The binomial difference between the claimed upper bound and the star term eventually exceeds the matching term."
+      },
+      "reading": {
+        "en": {
+          "statement": "Füredi conjectured that for every fixed integer $t\\ge 3$ and all sufficiently large $n$, every simple $t$-uniform hypergraph on $n$ vertices that avoids generalized four-cycles has at most $\\binom{n}{t-1}$ edges. Equivalently,\n$$M_t(n)\\le \\binom{n}{t-1}.$$",
+          "title": "Füredi’s eventual upper bound for generalized four-cycle-free hypergraphs",
+          "value": "The finite upper bound states an eventual inequality with the exact binomial coefficient. It includes the uniformity-three case where Füredi’s exact formula for higher uniformity does not apply."
+        },
+        "zh": {
+          "statement": "Füredi 猜想，对每个固定的整数 $t\\ge 3$，当 $n$ 充分大时，任一不含广义四圈的 $n$ 顶点简单 $t$-一致超图至多有 $\\binom{n}{t-1}$ 条边。等价地，\n$$M_t(n)\\le \\binom{n}{t-1}.$$",
+          "title": "Füredi 关于不含广义四圈的超图最终上界的猜想",
+          "value": "这个命题给出以精确二项式系数为界的最终不等式，范围包括独立的三一致情形。"
+        }
+      }
+    }
+  }
 }
